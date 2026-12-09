@@ -1,42 +1,42 @@
 {
-  "updatedAt": "2026-12-08T17:58:26.109Z",
-  "date": "2026-12-08",
+  "updatedAt": "2026-12-09T03:35:56.934Z",
+  "date": "2026-12-09",
   "sources": {
     "bilibili": {
       "ok": true,
       "count": 50,
       "label": "B站热搜",
-      "ms": 851
-    },
-    "weibo-search": {
-      "ok": true,
-      "count": 50,
-      "label": "微博热搜",
-      "ms": 1288
-    },
-    "zhihu-video": {
-      "ok": true,
-      "count": 3,
-      "label": "知乎热门视频",
-      "ms": 1291
-    },
-    "zhihu-search": {
-      "ok": true,
-      "count": 30,
-      "label": "知乎热搜榜",
-      "ms": 1319
-    },
-    "zhihu-questions": {
-      "ok": true,
-      "count": 30,
-      "label": "知乎热门话题",
-      "ms": 1327
+      "ms": 783
     },
     "toutiao-search": {
       "ok": true,
       "count": 50,
       "label": "今日头条热搜",
-      "ms": 1421
+      "ms": 1096
+    },
+    "zhihu-questions": {
+      "ok": true,
+      "count": 30,
+      "label": "知乎热门话题",
+      "ms": 1109
+    },
+    "zhihu-search": {
+      "ok": true,
+      "count": 30,
+      "label": "知乎热搜榜",
+      "ms": 1126
+    },
+    "weibo-search": {
+      "ok": true,
+      "count": 51,
+      "label": "微博热搜",
+      "ms": 1266
+    },
+    "zhihu-video": {
+      "ok": true,
+      "count": 4,
+      "label": "知乎热门视频",
+      "ms": 1319
     }
   }
 }
