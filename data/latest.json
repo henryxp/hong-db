@@ -1,42 +1,42 @@
 {
-  "updatedAt": "2026-12-22T00:17:29.932Z",
+  "updatedAt": "2026-12-22T13:46:36.928Z",
   "date": "2026-12-22",
   "sources": {
     "bilibili": {
       "ok": true,
       "count": 50,
       "label": "B站热搜",
-      "ms": 738
+      "ms": 601
     },
     "toutiao-search": {
       "ok": true,
       "count": 50,
       "label": "今日头条热搜",
-      "ms": 795
-    },
-    "zhihu-video": {
-      "ok": true,
-      "count": 2,
-      "label": "知乎热门视频",
-      "ms": 1029
+      "ms": 653
     },
     "weibo-search": {
       "ok": true,
       "count": 52,
       "label": "微博热搜",
-      "ms": 1130
+      "ms": 988
     },
     "zhihu-search": {
       "ok": true,
       "count": 30,
       "label": "知乎热搜榜",
-      "ms": 1112
+      "ms": 1321
     },
     "zhihu-questions": {
       "ok": true,
       "count": 30,
       "label": "知乎热门话题",
-      "ms": 1680
+      "ms": 1343
+    },
+    "zhihu-video": {
+      "ok": true,
+      "count": 4,
+      "label": "知乎热门视频",
+      "ms": 1551
     }
   }
 }
